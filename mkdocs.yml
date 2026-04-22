@@ -1,0 +1,52 @@
+﻿site_name: "Hafiz Rashid Hussain – MEP Draftsman & Data Analyst"
+site_description: "Senior MEP Draftsman and Data Analyst portfolio based in Riyadh, Saudi Arabia."
+site_author: "Hafiz Rashid Hussain"
+repo_url: "https://www.linkedin.com/in/mepdraftsman/"
+nav:
+  - Home: index.md
+  - About: about.md
+  - Skills: skills.md
+  - Projects: projects.md
+  - Data Analysis: data-analysis.md
+  - Contact: contact.md
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: slate
+      primary: blue-grey
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: "Switch to dark mode"
+    - scheme: light
+      primary: blue-grey
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: "Switch to light mode"
+  features:
+    - navigation.top
+    - navigation.tabs
+    - search.highlight
+    - content.tabs.link
+    - navigation.instant
+  font:
+    text: "Roboto"
+    code: "Roboto Mono"
+  icon:
+    repo: fontawesome/brands/github
+  extra_css:
+    - stylesheets/extra.css
+copyright: "Â© 2026 Hafiz Rashid Hussain | MEP Draftsman & Data Analyst | Riyadh, Saudi Arabia"
+extra:
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/mepdraftsman/
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - toc:
+      permalink: true
+
